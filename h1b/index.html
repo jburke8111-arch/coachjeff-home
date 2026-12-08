@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>H-1B Sponsor Search — Which Employers Sponsor H-1B Visas? | Coach Jeff</title>
-<meta name="description" content="Free, no-login search of USCIS H-1B Employer Data Hub records. See which employers filed H-1B petitions, how many were approved, and check a list of companies at once. For international students. By Coach Jeff.">
+<meta name="description" content="Free, no-login search of USCIS H-1B Employer Data Hub records. See which employers had H-1B petitions approved, how many were approved, and check a list of companies at once. For international students. By Coach Jeff.">
 <link rel="canonical" href="https://coachjeff.netlify.app/h1b/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Experience Career System">
@@ -64,7 +64,7 @@ input,select,textarea{width:100%;min-height:44px;padding:8px 10px;border:1px sol
   <div class="wrap">
     <div class="kick">Tool 05 · For international students</div>
     <h1>Which employers sponsor H-1B visas?</h1>
-    <p id="dek">Search every employer that filed H-1B petitions with U.S. Citizenship and Immigration Services (USCIS) in fiscal year 2026, or check a whole list of companies from your job tracker at once.</p>
+    <p id="dek">Search every employer whose H-1B petitions U.S. Citizenship and Immigration Services (USCIS) decided in fiscal year 2026, or check a whole list of companies from your job tracker at once.</p>
   </div>
 </section>
 <div id="stale" role="status"><div class="wrap">This data may be out of date. A newer fiscal year of USCIS data has probably been released since it was last updated.</div></div>
@@ -175,7 +175,7 @@ textarea{min-height:260px;line-height:1.5;resize:vertical}
         <div><span class="tag t1">Active sponsor</span> 10 or more new-hire approvals</div>
         <div><span class="tag t2">Some sponsorship</span> 1 to 9 new-hire approvals</div>
         <div><span class="tag t3">Transfers/extensions only</span> no new hires, but other approvals</div>
-        <div><span class="tag t0">No record</span> no H-1B petitions found this year</div>
+        <div><span class="tag t0">No record</span> no H-1B petition decisions found this fiscal year</div>
       </div>
     </div>
     <div>
@@ -196,9 +196,9 @@ textarea{min-height:260px;line-height:1.5;resize:vertical}
   <div class="know">
     <h2>What this does and doesn't tell you</h2>
     <ul>
-      <li><strong>It covers H-1B petitions only.</strong> It shows whether a company filed for H-1B workers and how USCIS decided. It doesn't cover green cards or other visa types.</li>
-      <li><strong>"No record" doesn't mean "won't hire you."</strong> Students on OPT or STEM OPT don't need sponsorship to start. Many employers hire them and sponsor an H-1B later, or never sponsor at all. Ask early in the process.</li>
-      <li><strong>Universities and some nonprofits are "cap-exempt."</strong> Universities, their affiliated nonprofits and nonprofit research organizations can file H-1B petitions year-round without the lottery. They're worth a close look.</li>
+      <li><strong>It covers H-1B petitions only.</strong> It shows how many of a company's H-1B petitions USCIS approved or denied during the fiscal year, counted by USCIS's first decision. It doesn't cover green cards or other visa types.</li>
+      <li><strong>"No record" doesn't mean "won't hire you."</strong> OPT doesn't require employer sponsorship. The STEM OPT extension requires an employer enrolled in E-Verify and a signed training plan (Form I-983), but not an H-1B. Some employers sponsor an H-1B later and some never do, so ask early in the process.</li>
+      <li><strong>Some employers are "cap-exempt."</strong> Colleges and universities, nonprofits related to or affiliated with them (some hospitals, for example), and nonprofit or government research organizations can file H-1B petitions year-round without the lottery. They're worth a close look.</li>
       <li><strong>"New hires approved" matters most for graduates.</strong> It counts petitions for new H-1B employment. "Change of employer" counts people who already hold an H-1B and are switching jobs.</li>
       <li><strong>The city is where the employer filed from,</strong> not necessarily where the job is.</li>
       <li><strong>For your own situation,</strong> talk with your school's international student office or an immigration attorney.</li>
@@ -246,7 +246,7 @@ async function load(){
     j=JSON.parse(new TextDecoder().decode(buf));
   }else j=await res.json();
   IND=j.industries;FY=String(j.fy);
-  $('dek').textContent=`Search every employer that filed H-1B petitions with U.S. Citizenship and Immigration Services (USCIS) in fiscal year ${FY} (${j.period}), or check a whole list of companies from your job tracker at once.`;
+  $('dek').textContent=`Search every employer whose H-1B petitions U.S. Citizenship and Immigration Services (USCIS) decided in fiscal year ${FY} (${j.period}), or check a whole list of companies from your job tracker at once.`;
   $('srcline').textContent=`USCIS H-1B Employer Data Hub, fiscal year ${FY} (${j.period}), downloaded ${j.downloaded}.`;
   const now=new Date(),sa=j.staleAfter.split('-').map(Number);
   if(now>=new Date(sa[0],sa[1]-1,sa[2]))$('stale').style.display='block';
