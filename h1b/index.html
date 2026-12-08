@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>H-1B Sponsor Search — Which Employers Sponsor H-1B Visas? | Coach Jeff</title>
+<meta name="description" content="Free, no-login search of USCIS H-1B Employer Data Hub records. See which employers filed H-1B petitions, how many were approved, and check a list of companies at once. For international students. By Coach Jeff.">
+<link rel="canonical" href="https://coachjeff.netlify.app/h1b/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Experience Career System">
+<meta property="og:title" content="H-1B Sponsor Search | Coach Jeff">
+<meta property="og:description" content="Free search of USCIS H-1B employer data for international students: which employers sponsor, how many approvals, and a bulk check for your job list.">
+<meta property="og:url" content="https://coachjeff.netlify.app/h1b/">
+<meta property="og:image" content="https://coachjeff.netlify.app/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Barlow+Condensed:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f2f3;--surface:#e9e9ea;--ink:#1d1f20;--mute:#5d5d60;--accent:#5980a6;--a100:#eef6ff;--a200:#d6ebff;--a300:#b5d9fd;--a700:#416180;--a800:#2c455d;--a900:#1d2d3d;--rule:color-mix(in srgb,#1d1f20 16%,transparent);--warn:#a8322a;--hd:"Barlow Condensed",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+a{color:var(--a700);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+@media(max-width:600px){.wrap{padding:0 16px}}
+.scroll{overflow-x:auto}
+input,select,button,textarea{font:inherit;font-size:16px;color:var(--ink)}
+input,select,textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--rule);background:#fff;border-radius:0}
+:focus{outline:none}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--rule);background:transparent;cursor:pointer;font-family:var(--hd);font-weight:600;font-size:16px;white-space:nowrap}
+.btn:hover{border-color:var(--accent);background:var(--a100)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.btn.primary:hover{background:#597ea3}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8.5em!important;text-align:start!important}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:66px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;margin-right:auto}
+.brand b{width:38px;height:38px;display:grid;place-items:center;background:var(--accent);color:#fff;font-family:var(--hd);font-size:18px;font-weight:600}
+.brand span{display:flex;flex-direction:column;line-height:1.15;font-family:var(--hd);font-size:19px;font-weight:600}
+.brand small{font-family:Barlow,sans-serif;font-weight:400;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#7a7a7d}
+.hero{background:var(--a900);color:var(--bg)}
+.hero .wrap{padding-top:44px;padding-bottom:36px}
+.kick{font-family:var(--hd);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--a300);margin-bottom:12px}
+.hero h1{font-size:clamp(34px,5vw,52px);max-width:22ch;color:var(--bg)}
+.hero p{color:var(--a200);max-width:66ch;margin:14px 0 0;font-size:17px}
+#stale{display:none;background:#fff4e5;border-bottom:1px solid #e9c48a;color:#6b3d00;font-size:15px}
+#stale .wrap{padding-top:10px;padding-bottom:10px}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><b>CJ</b><span>Coach Jeff<small>Experience Career System</small></span></a>
+    <a class="btn" href="/">← All free tools</a>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <div class="kick">Tool 05 · For international students</div>
+    <h1>Which employers sponsor H-1B visas?</h1>
+    <p id="dek">Search every employer that filed H-1B petitions with U.S. Citizenship and Immigration Services (USCIS) in fiscal year 2026, or check a whole list of companies from your job tracker at once.</p>
+  </div>
+</section>
+<div id="stale" role="status"><div class="wrap">This data may be out of date. A newer fiscal year of USCIS data has probably been released since it was last updated.</div></div>
+
+<style>
+.views{display:flex;gap:0;border-bottom:2px solid var(--ink);margin-top:24px;flex-wrap:wrap}
+.views a{padding:10px 18px;min-height:44px;color:var(--mute);text-decoration:none;font-family:var(--hd);font-weight:600;font-size:18px;border:2px solid transparent;border-bottom:0;margin-bottom:-2px}
+.views a[aria-current=page]{border-color:var(--ink);background:var(--bg);color:var(--ink)}
+</style>
+<nav class="wrap" aria-label="Views">
+  <div class="views"><a href="#search" id="navS">Search employers</a><a href="#check-list" id="navL">Check a list of companies</a></div>
+</nav>
+
+<main>
+<div id="vSearch">
+<style>
+.filters{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.8fr);gap:12px;background:var(--surface);padding:16px;margin-top:20px;border:1px solid var(--rule)}
+.filters label,.lbl{display:block;font-size:13px;font-weight:500;margin-bottom:4px;color:var(--mute)}
+.row2{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:12px 0 0}
+.row2 label{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
+.row2 input[type=checkbox]{width:20px;height:20px;min-height:0}
+.row2 input[type=number]{width:90px}
+@media(max-width:900px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.filters{grid-template-columns:minmax(0,1fr)}}
+.totals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid var(--ink);border-bottom:1px solid var(--rule);margin-top:20px}
+.totals div{padding:12px 14px;border-left:1px solid var(--rule)}.totals div:first-child{border-left:0;padding-left:0}
+.totals b{display:block;font-family:var(--hd);font-weight:600;font-size:clamp(24px,3vw,32px);line-height:1.1;white-space:nowrap}
+.totals span{font-size:13px;color:var(--mute)}
+.status{font-size:14px;color:var(--mute);margin:10px 0 0;min-height:1.5em}
+@media(max-width:600px){.totals{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.totals div:nth-child(3){border-left:0;padding-left:0}}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;font-weight:500;color:var(--mute);border-bottom:2px solid var(--ink);padding:0;vertical-align:bottom}
+th button{all:unset;cursor:pointer;display:block;padding:8px}
+th.n,td.n{text-align:right}th.n button{text-align:right;width:calc(100% - 16px)}
+th[aria-sort=descending] button::after{content:" ↓";color:var(--accent)}th[aria-sort=ascending] button::after{content:" ↑";color:var(--accent)}
+td{padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+td.emp{font-weight:500}td .sub{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.bar{display:inline-block;height:8px;background:var(--accent);vertical-align:middle;margin-right:6px}
+.low{color:var(--warn);font-weight:600}
+.pager{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:16px 0}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+</style>
+<section class="wrap">
+  <form class="filters" id="f" autocomplete="off">
+    <div><label for="q">Employer name</label><input id="q" type="search" placeholder="e.g. Deloitte, Texas Instruments"></div>
+    <div><label for="st">State</label><select id="st"><option value="">All states</option></select></div>
+    <div><label for="city">City</label><input id="city" type="search" placeholder="e.g. Dallas"></div>
+    <div><label for="ind">Industry</label><select id="ind"><option value="">All industries</option></select></div>
+  </form>
+  <div class="row2">
+    <label><input type="checkbox" id="combine" checked> Combine an employer's locations</label>
+    <label><input type="checkbox" id="newonly"> Only employers with new-hire approvals</label>
+    <label for="minp">Min. petitions <input type="number" id="minp" min="0" value="0" inputmode="numeric"></label>
+    <button class="btn" id="reset" type="button">Clear</button>
+    <button class="btn primary" id="copy" type="button">Copy results</button>
+  </div>
+  <div class="totals" aria-live="polite">
+    <div><b id="tEmp">–</b><span>matching employers</span></div>
+    <div><b id="tNew">–</b><span>new-hire approvals</span></div>
+    <div><b id="tApp">–</b><span>all approvals</span></div>
+    <div><b id="tRate">–</b><span>approval rate</span></div>
+  </div>
+  <p class="status" id="status">Loading employer data…</p>
+  <div class="scroll">
+    <table class="stack" id="tbl">
+      <thead><tr>
+        <th data-k="name"><button>Employer</button></th>
+        <th data-k="loc"><button>Location</button></th>
+        <th data-k="ind"><button>Industry</button></th>
+        <th class="n" data-k="na"><button>New hires approved</button></th>
+        <th class="n" data-k="ca"><button>Change of employer approved</button></th>
+        <th class="n" data-k="ta"><button>All approved</button></th>
+        <th class="n" data-k="td"><button>All denied</button></th>
+        <th class="n" data-k="rate"><button>Approval rate</button></th>
+      </tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+  </div>
+  <div class="pager">
+    <button class="btn" id="prev" type="button">← Previous</button>
+    <span id="pg" style="font-size:14px;color:var(--mute)"></span>
+    <button class="btn" id="next" type="button">Next →</button>
+  </div>
+</section>
+</div>
+
+<div id="vList" hidden>
+<style>
+.lgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;align-items:start;padding-top:24px}
+textarea{min-height:260px;line-height:1.5;resize:vertical}
+.hint{font-size:14px;color:var(--mute);margin:6px 0 12px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;white-space:nowrap}
+.t1{background:var(--accent);color:#fff}.t2{background:var(--a200);color:var(--a800)}.t3{border:1px solid var(--rule);color:var(--mute)}.t0{border:1px dashed var(--rule);color:var(--mute)}
+.legend{display:grid;gap:6px;font-size:14px;color:var(--mute);margin-top:14px}
+#lwarn{color:var(--warn);font-weight:500;font-size:14px;min-height:1.4em;margin:8px 0 0}
+@media(max-width:900px){.lgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap">
+  <div class="lgrid">
+    <div>
+      <h2 style="font-size:28px">Paste company names</h2>
+      <p class="hint">One per line, up to 500 companies. You can leave off "Inc." or "LLC"; the tool ignores them.</p>
+      <textarea id="lin" aria-label="Company names, one per line, up to 500" placeholder="JPMorgan Chase&#10;Deloitte&#10;Texas Instruments&#10;American Airlines"></textarea>
+      <p id="lwarn" role="status"></p>
+      <div class="row2"><button class="btn primary" id="lgo" type="button">Check list</button><button class="btn" id="lcopy" type="button">Copy results</button></div>
+      <div class="legend">
+        <div><span class="tag t1">Active sponsor</span> 10 or more new-hire approvals</div>
+        <div><span class="tag t2">Some sponsorship</span> 1 to 9 new-hire approvals</div>
+        <div><span class="tag t3">Transfers/extensions only</span> no new hires, but other approvals</div>
+        <div><span class="tag t0">No record</span> no H-1B petitions found this year</div>
+      </div>
+    </div>
+    <div>
+      <p id="lstat" class="hint" style="margin-top:0">Results appear here.</p>
+      <div class="scroll"><table class="stack"><thead><tr><th style="padding:8px">Company</th><th style="padding:8px">Status</th><th class="n" style="padding:8px">New hires approved</th><th class="n" style="padding:8px">All approved</th><th class="n" style="padding:8px">Approval rate</th></tr></thead><tbody id="lout"></tbody></table></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<style>
+.know{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--accent);padding:20px 24px;margin:36px 0 0}
+.know h2{font-size:26px;margin-bottom:10px}
+.know ul{margin:0;padding-left:20px;max-width:80ch}
+.know li{margin:0 0 8px}
+</style>
+<section class="wrap">
+  <div class="know">
+    <h2>What this does and doesn't tell you</h2>
+    <ul>
+      <li><strong>It covers H-1B petitions only.</strong> It shows whether a company filed for H-1B workers and how USCIS decided. It doesn't cover green cards or other visa types.</li>
+      <li><strong>"No record" doesn't mean "won't hire you."</strong> Students on OPT or STEM OPT don't need sponsorship to start. Many employers hire them and sponsor an H-1B later, or never sponsor at all. Ask early in the process.</li>
+      <li><strong>Universities and some nonprofits are "cap-exempt."</strong> Universities, their affiliated nonprofits and nonprofit research organizations can file H-1B petitions year-round without the lottery. They're worth a close look.</li>
+      <li><strong>"New hires approved" matters most for graduates.</strong> It counts petitions for new H-1B employment. "Change of employer" counts people who already hold an H-1B and are switching jobs.</li>
+      <li><strong>The city is where the employer filed from,</strong> not necessarily where the job is.</li>
+      <li><strong>For your own situation,</strong> talk with your school's international student office or an immigration attorney.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--a900);color:var(--a200);margin-top:56px;font-size:14px}
+footer .wrap{padding-top:28px;padding-bottom:28px;display:grid;gap:8px}
+footer p{margin:0;max-width:90ch}
+footer a{color:var(--a200)}
+footer strong{color:var(--bg)}
+</style>
+<footer>
+  <div class="wrap">
+    <p><strong>Source:</strong> <span id="srcline">USCIS H-1B Employer Data Hub.</span> Approval rate = all approvals ÷ (approvals + denials). USCIS counts each petition's first decision only. Some employer names are withheld by USCIS and appear as "Name withheld."</p>
+    <p>This tool is not affiliated with or endorsed by USCIS or any government agency. It is informational only and is not legal or immigration advice.</p>
+    <p>Coach Jeff — Experience Career System™ · © 2026 Jeff Burke · <a href="/">All free tools</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n.toLocaleString('en-US');
+const pct=(a,d)=>a+d?a/(a+d):null;
+const fmtPct=r=>r==null?'—':(r*100).toFixed(1)+'%';
+const PAGE=50, LIST_MAX=500;
+let D=null,IND=[],FY='',view=[],page=0,sortK='na',sortDir=-1;
+const fields=['q','st','city','ind','combine','newonly','minp'];
+function save(){try{const o={};for(const k of fields){const e=$(k);o[k]=e.type==='checkbox'?e.checked:e.value}o.sortK=sortK;o.sortDir=sortDir;localStorage.setItem('cj-h1b-search',JSON.stringify(o))}catch(e){}}
+function restore(){try{const o=JSON.parse(localStorage.getItem('cj-h1b-search')||'null');if(!o)return;for(const k of fields){const e=$(k);if(!(k in o))continue;if(e.type==='checkbox')e.checked=o[k];else e.value=o[k]}if(o.sortK){sortK=o.sortK;sortDir=o.sortDir}}catch(e){}}
+
+async function load(){
+  const res=await fetch('data.json');
+  if(!res.ok)throw new Error('HTTP '+res.status);
+  let j;
+  if(res.body&&res.body.getReader){
+    const reader=res.body.getReader();const chunks=[];let got=0;
+    for(;;){const {done,value}=await reader.read();if(done)break;chunks.push(value);got+=value.length;const t='Loading employer data… '+(got/1048576).toFixed(1)+' MB';$('status').textContent=t;if(!pendingList)$('lstat').textContent=t;}
+    const buf=new Uint8Array(got);let o=0;for(const c of chunks){buf.set(c,o);o+=c.length}
+    j=JSON.parse(new TextDecoder().decode(buf));
+  }else j=await res.json();
+  IND=j.industries;FY=String(j.fy);
+  $('dek').textContent=`Search every employer that filed H-1B petitions with U.S. Citizenship and Immigration Services (USCIS) in fiscal year ${FY} (${j.period}), or check a whole list of companies from your job tracker at once.`;
+  $('srcline').textContent=`USCIS H-1B Employer Data Hub, fiscal year ${FY} (${j.period}), downloaded ${j.downloaded}.`;
+  const now=new Date(),sa=j.staleAfter.split('-').map(Number);
+  if(now>=new Date(sa[0],sa[1]-1,sa[2]))$('stale').style.display='block';
+  D=j.rows.map(r=>({name:r[0]||'Name withheld',city:r[1],st:r[2],ind:r[3],na:r[4],nd:r[5],ca:r[6],cd:r[7],ta:r[8],td:r[9],key:(r[0]||'').toUpperCase(),cityU:r[1].toUpperCase()}));
+  const states=[...new Set(D.map(r=>r.st).filter(Boolean))].sort();
+  $('st').insertAdjacentHTML('beforeend',states.map(s=>`<option>${esc(s)}</option>`).join(''));
+  $('ind').insertAdjacentHTML('beforeend',IND.map((s,i)=>`<option value="${i}">${esc(s.replace(/^[\d-]+ - /,''))}</option>`).join(''));
+  restore();
+  run();
+  if(pendingList||$('lin').value.trim())checkList();else $('lstat').textContent='Data loaded. Paste names and click Check list.';
+}
+
+function run(){
+  if(!D)return;
+  const q=$('q').value.trim().toUpperCase().split(/\s+/).filter(Boolean);
+  const st=$('st').value, city=$('city').value.trim().toUpperCase(), ind=$('ind').value;
+  const minp=+$('minp').value||0, newonly=$('newonly').checked, combine=$('combine').checked;
+  let rows=D.filter(r=>{
+    if(st&&r.st!==st)return false;
+    if(city&&!r.cityU.includes(city))return false;
+    if(ind!==''&&r.ind!==+ind)return false;
+    for(const w of q)if(!r.key.includes(w))return false;
+    return true;
+  });
+  if(combine){
+    const m=new Map();
+    for(const r of rows){
+      const k=r.key||('\u0000'+r.city+r.st);
+      let g=m.get(k);
+      if(!g){g={name:r.name,locs:new Map(),inds:new Set(),na:0,nd:0,ca:0,cd:0,ta:0,td:0};m.set(k,g)}
+      const lk=r.city+', '+r.st;g.locs.set(lk,(g.locs.get(lk)||0)+r.ta+r.td);
+      if(r.ind>=0)g.inds.add(r.ind);
+      for(const f of ['na','nd','ca','cd','ta','td'])g[f]+=r[f];
+    }
+    rows=[...m.values()].map(g=>{const locs=[...g.locs.entries()].sort((a,b)=>b[1]-a[1]);return{name:g.name,city:locs[0]?.[0]||'',more:locs.length-1,ind:[...g.inds][0]??-1,na:g.na,nd:g.nd,ca:g.ca,cd:g.cd,ta:g.ta,td:g.td}});
+  }else rows=rows.map(r=>({...r,city:r.city&&r.st?r.city+', '+r.st:(r.city||r.st),more:0}));
+  rows=rows.filter(r=>(r.ta+r.td)>=minp&&(!newonly||r.na>0));
+  for(const r of rows)r.rate=pct(r.ta,r.td);
+  const get={name:r=>r.name,loc:r=>r.city,ind:r=>IND[r.ind]||'',na:r=>r.na,ca:r=>r.ca,ta:r=>r.ta,td:r=>r.td,rate:r=>r.rate??-1}[sortK];
+  rows.sort((a,b)=>{const x=get(a),y=get(b);const c=typeof x==='string'?x.localeCompare(y):x-y;return c*sortDir||b.ta-a.ta});
+  view=rows;page=0;
+  let na=0,ta=0,td=0;for(const r of rows){na+=r.na;ta+=r.ta;td+=r.td}
+  $('tEmp').textContent=fmt(rows.length);$('tNew').textContent=fmt(na);$('tApp').textContent=fmt(ta);$('tRate').textContent=fmtPct(pct(ta,td));
+  $('status').textContent=rows.length?`Showing ${fmt(rows.length)} ${combine?'employers':'employer locations'}, FY${FY}.`:'No matches.';
+  for(const th of document.querySelectorAll('th[data-k]'))th.setAttribute('aria-sort',th.dataset.k===sortK?(sortDir<0?'descending':'ascending'):'none');
+  draw();save();
+}
+
+function draw(){
+  const max=Math.max(1,...view.slice(0,500).map(r=>r.na));
+  const pageRows=view.slice(page*PAGE,(page+1)*PAGE);
+  $('tb').innerHTML=pageRows.length?pageRows.map(r=>{
+    const indName=IND[r.ind]?IND[r.ind].replace(/^[\d-]+ - /,''):'—';
+    const w=Math.max(r.na?2:0,Math.round(r.na/max*60));
+    const low=r.rate!=null&&r.rate<0.9;
+    return `<tr><td class="emp">${esc(r.name)}</td><td>${esc(r.city)}${r.more?`<span class="sub">+${r.more} more location${r.more>1?'s':''}</span>`:''}</td><td>${esc(indName)}</td><td class="n"><span class="bar" style="width:${w}px"></span>${fmt(r.na)}</td><td class="n">${fmt(r.ca)}</td><td class="n">${fmt(r.ta)}</td><td class="n">${fmt(r.td)}</td><td class="n${low?' low':''}">${fmtPct(r.rate)}</td></tr>`}).join('')
+    :`<tr><td colspan="8" class="empty">No employers match. Try fewer words, or clear the state or industry filter.</td></tr>`;
+  const pages=Math.max(1,Math.ceil(view.length/PAGE));
+  $('pg').textContent=`Page ${page+1} of ${fmt(pages)}`;
+  $('prev').disabled=page===0;$('next').disabled=page>=pages-1;
+}
+
+const SUFFIX=new Set(['LLC','INC','INCORPORATED','CORP','CORPORATION','CO','COMPANY','LTD','LIMITED','LP','LLP','PLLC','PC','PA','NA','THE','USA','US','GROUP','HOLDINGS','PLC']);
+const norm=s=>String(s).toUpperCase().replace(/&/g,' AND ').replace(/[^A-Z0-9 ]+/g,' ').split(/\s+/).filter(w=>w&&!SUFFIX.has(w));
+const TIER=['No record','Active sponsor','Some sponsorship','Transfers/extensions only'];
+let EMP=null,LRES=[],pendingList=false;
+function buildEmp(){const m=new Map();for(const r of D){if(!r.key)continue;let g=m.get(r.key);if(!g){g={name:r.name,w:norm(r.name),na:0,ta:0,td:0};m.set(r.key,g)}g.na+=r.na;g.ta+=r.ta;g.td+=r.td}EMP=[...m.values()];}
+function listNames(){return $('lin').value.split(/\n/).map(s=>s.trim()).filter(Boolean)}
+function checkList(){
+  const all=listNames();
+  $('lwarn').textContent=all.length>LIST_MAX?`You pasted ${fmt(all.length)} companies. Only the first ${LIST_MAX} were checked.`:'';
+  if(!D){pendingList=true;$('lstat').textContent='Still loading the employer data. Your results will appear as soon as it finishes.';return}
+  pendingList=false;if(!EMP)buildEmp();
+  LRES=all.slice(0,LIST_MAX).map(n=>{
+    const q=norm(n);if(!q.length)return{n,hits:[],tier:0};
+    const hits=EMP.filter(e=>e.w[0]===q[0]&&q.every(t=>e.w.includes(t))).sort((a,b)=>b.ta-a.ta);
+    let na=0,ta=0,td=0;for(const h of hits){na+=h.na;ta+=h.ta;td+=h.td}
+    const tier=!hits.length||!(ta+td)?0:na>=10?1:na>0?2:3;
+    return{n,hits,na,ta,td,tier};
+  });
+  $('lout').innerHTML=LRES.map(r=>{
+    const shown=r.hits.slice(0,3).map(h=>esc(h.name)).join('; ')+(r.hits.length>3?` +${r.hits.length-3} more`:'');
+    return `<tr><td class="emp">${esc(r.n)}${r.hits.length?`<span class="sub">Matched: ${shown}</span>`:''}</td><td><span class="tag t${r.tier}">${TIER[r.tier]}</span></td><td class="n">${r.hits.length?fmt(r.na):'—'}</td><td class="n">${r.hits.length?fmt(r.ta):'—'}</td><td class="n">${r.hits.length?fmtPct(pct(r.ta,r.td)):'—'}</td></tr>`}).join('')||'<tr><td colspan="5" class="empty">Paste at least one company name.</td></tr>';
+  const c=[0,0,0,0];for(const r of LRES)c[r.tier]++;
+  $('lstat').textContent=LRES.length?`${LRES.length} companies checked against FY${FY}: ${c[1]} active sponsors, ${c[2]} with some sponsorship, ${c[3]} transfers/extensions only, ${c[0]} with no record. Check the "Matched" names: a short or common name can pick up unrelated companies.`:'Results appear here.';
+  try{localStorage.setItem('cj-h1b-list',$('lin').value)}catch(e){}
+}
+
+let t;const deb=()=>{clearTimeout(t);t=setTimeout(run,180)};
+for(const k of ['q','city','minp'])$(k).addEventListener('input',deb);
+for(const k of ['st','ind','combine','newonly'])$(k).addEventListener('change',run);
+$('f').addEventListener('submit',e=>e.preventDefault());
+$('reset').addEventListener('click',()=>{$('q').value='';$('st').value='';$('city').value='';$('ind').value='';$('minp').value=0;$('newonly').checked=false;$('combine').checked=true;sortK='na';sortDir=-1;run()});
+$('prev').addEventListener('click',()=>{page--;draw();$('tbl').scrollIntoView({block:'start'})});
+$('next').addEventListener('click',()=>{page++;draw();$('tbl').scrollIntoView({block:'start'})});
+for(const th of document.querySelectorAll('th[data-k]'))th.querySelector('button').addEventListener('click',()=>{const k=th.dataset.k;if(sortK===k)sortDir=-sortDir;else{sortK=k;sortDir=(k==='name'||k==='loc'||k==='ind')?1:-1}run()});
+async function copyText(btn,text,label,done){try{await navigator.clipboard.writeText(text);btn.textContent=done}catch(e){btn.textContent='Copy blocked'}setTimeout(()=>btn.textContent=label,2500)}
+$('copy').addEventListener('click',()=>{
+  const head=['Employer','Location','Industry','New hires approved','New hires denied','Change of employer approved','Change of employer denied','All approved','All denied','Approval rate'];
+  const lines=[head.join('\t')].concat(view.slice(0,5000).map(r=>[r.name,r.city,IND[r.ind]||'',r.na,r.nd,r.ca,r.cd,r.ta,r.td,fmtPct(r.rate)].join('\t')));
+  copyText($('copy'),lines.join('\n'),'Copy results',`Copied ${fmt(Math.min(view.length,5000))} rows`);
+});
+$('lgo').addEventListener('click',checkList);
+let lt;$('lin').addEventListener('input',()=>{clearTimeout(lt);lt=setTimeout(()=>{if(D)checkList()},500)});
+$('lcopy').addEventListener('click',()=>{
+  if(!LRES.length)checkList();
+  const lines=[`Company\tH-1B status FY${FY}\tNew hires approved\tAll approved\tApproval rate`].concat(LRES.map(r=>[r.n,TIER[r.tier],r.hits.length?r.na:'',r.hits.length?r.ta:'',r.hits.length?fmtPct(pct(r.ta,r.td)):''].join('\t')));
+  copyText($('lcopy'),lines.join('\n'),'Copy results','Copied');
+});
+function route(){const L=location.hash==='#check-list';$('vSearch').hidden=L;$('vList').hidden=!L;if(L){$('navL').setAttribute('aria-current','page');$('navS').removeAttribute('aria-current')}else{$('navS').setAttribute('aria-current','page');$('navL').removeAttribute('aria-current')}}
+window.addEventListener('hashchange',route);route();
+try{const v=localStorage.getItem('cj-h1b-list');if(v)$('lin').value=v}catch(e){}
+load().catch(e=>{$('status').textContent=$('lstat').textContent='Could not load the employer data. Please refresh the page. ('+e.message+')'});
+}
+</script>
+</body>
+</html>
